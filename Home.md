@@ -8,6 +8,8 @@ Welcome to the eirTasker wiki!
 
 ## Plugin Capabilities
 
+ - [Object Detection](ObjdPlug)
+
 ### Object Detection
 
 #### Interfaces & Tasks
