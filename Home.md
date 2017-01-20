@@ -10,25 +10,29 @@ Welcome to the eirTasker wiki!
 
 ### Object Detection
 
+#### Interfaces & Tasks
+
  - [Object Image Loader](ObjdLoad)
 
  - [Object Observation](ObjdObs)
 
  - [Object Election](ObjdElect)
 
-
-#### Interface & Tasks
+#### Plugins
 
 ##### Object Image Loader
 
+ - [Basic Loader (builtin)](ObjdLoadBasic)
+
 ##### Object Observer
 
-###### Context
+ - [Stub (builtin)](ObjdObsStub)
 
-##### Object Election
+ - [Viola-Jones, Ada-boosted, Haar Cascade Object Observer](VJABHaarObs)
 
-#### Plugins
+##### Object Elector
 
-##### VJABHaar
+ - [Sample (builtin)](ObjElectSample)
 
-*Viola-Jones, Ada-boosted, Haar Cascade Object Detector*
+ - [EclipseIR Standard](ObjElectEIR1)
+
